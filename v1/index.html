@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Открытие рынка Апорт</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@400;600;700;800&family=Unbounded:wght@900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+
+    <header class="header">
+      <a class="logo" href="#top" aria-label="Апорт — на главную">
+        <span class="logo__mark"><img src="assets/sprout-header.svg" width="32" height="32" alt=""></span>
+        <span class="logo__text">Апорт</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#products">На прилавках</a>
+        <a href="#why">Почему мы</a>
+        <a href="#program">Программа</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn-header" href="#signup">Приду на открытие</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero__content">
+          <div class="hero__badge-row">
+            <span class="hero__badge"><span class="hero__badge-dot"></span>Новый рынок в Алматы</span>
+          </div>
+          <h1 class="hero__title">Сочное открытие рынка <span class="hero__title-accent">«Апорт»</span></h1>
+          <p class="hero__lead">Овощи и фрукты от местных фермеров. Пробуйте, выбирайте, знакомьтесь.</p>
+          <div class="hero__date-row">
+            <span class="hero__date">12 декабря, суббота, 10:00</span>
+          </div>
+          <div class="hero__actions">
+            <a class="btn-primary" href="#signup">
+              Приду на открытие
+              <img src="assets/arrow-hero.svg" width="20" height="20" alt="">
+            </a>
+            <a class="btn-outline" href="#products">Что будет на прилавках</a>
+          </div>
+        </div>
+
+        <div class="hero__art">
+          <div class="hero__card">
+            <img class="hero__photo" src="assets/hero.png" alt="Свежие яблоки, гранаты, мандарины, тыква и зелень">
+            <div class="hero__shine"></div>
+          </div>
+          <span class="hero__tag">Всё свежее!</span>
+          <div class="hero__sticker"><span>От поля<br>до рынка</span></div>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__band">
+          <div class="marquee__track">
+            <span class="marquee__item">Яблоки<i>✦</i></span>
+            <span class="marquee__item">Хурма<i>✦</i></span>
+            <span class="marquee__item">Мандарины<i>✦</i></span>
+            <span class="marquee__item">Гранаты<i>✦</i></span>
+            <span class="marquee__item">Тыква<i>✦</i></span>
+            <span class="marquee__item">Свежая зелень<i>✦</i></span>
+            <span class="marquee__item">Яблоки<i>✦</i></span>
+            <span class="marquee__item">Хурма<i>✦</i></span>
+            <span class="marquee__item">Мандарины<i>✦</i></span>
+            <span class="marquee__item">Гранаты<i>✦</i></span>
+            <span class="marquee__item">Тыква<i>✦</i></span>
+            <span class="marquee__item">Свежая зелень<i>✦</i></span>
+          </div>
+        </div>
+      </div>
+
+      <section class="products" id="products">
+        <div class="section-head">
+          <div class="section-head__main">
+            <p class="eyebrow eyebrow--green">Собрали самое вкусное</p>
+            <h2 class="title title--nowrap">На прилавках</h2>
+          </div>
+          <p class="section-head__lead">Каждый день — свежая поставка и новые сезонные находки.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/hero.png" alt="">
+              <span class="card__tag card__tag--red">Местный хит</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Яблоки</h3>
+              <p class="card__text">Хрустящие, сладкие, с горных садов Алматинской области.</p>
+            </div>
+          </article>
+
+          <article class="card card--shift">
+            <div class="card__media">
+              <img src="assets/hero.png" alt="">
+              <span class="card__tag card__tag--orange">Сезонное</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Хурма</h3>
+              <p class="card__text">Медовая и мягкая — та самая, которую ждёшь всю осень.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/hero.png" alt="">
+              <span class="card__tag card__tag--lime">Витамин C</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Мандарины</h3>
+              <p class="card__text">Сочные, ароматные и легко чистятся. Берите с запасом.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/hero.png" alt="">
+              <span class="card__tag card__tag--red">Сочно!</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Гранаты</h3>
+              <p class="card__text">Спелые рубиновые зёрна для салатов, соков и просто так.</p>
+            </div>
+          </article>
+
+          <article class="card card--shift">
+            <div class="card__media">
+              <img src="assets/hero.png" alt="">
+              <span class="card__tag card__tag--orange">Для уюта</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Тыква</h3>
+              <p class="card__text">Сладкая мякоть для тёплых супов, каш и домашней выпечки.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/hero.png" alt="">
+              <span class="card__tag card__tag--lime">С грядки</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Свежая зелень</h3>
+              <p class="card__text">Кинза, укроп и петрушка — собраны сегодня утром.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="why" id="why">
+        <div class="why__inner">
+          <div class="why__head">
+            <p class="eyebrow eyebrow--lime">Без секретных ингредиентов</p>
+            <h2 class="title title--white title--16">Почему к нам хочется возвращаться</h2>
+          </div>
+
+          <div class="why__cards">
+            <article class="why-card why-card--lime">
+              <p class="why-card__num">/ 01</p>
+              <h3 class="why-card__title">Напрямую от фермеров</h3>
+              <p class="why-card__text">Знаем, кто и где вырастил каждый наш продукт.</p>
+            </article>
+            <article class="why-card why-card--orange">
+              <p class="why-card__num">/ 02</p>
+              <h3 class="why-card__title">Всегда свежее</h3>
+              <p class="why-card__text">Короткий путь от поля до прилавка — без долгих складов.</p>
+            </article>
+            <article class="why-card why-card--red">
+              <p class="why-card__num">/ 03</p>
+              <h3 class="why-card__title">Честные цены</h3>
+              <p class="why-card__text">Без лишних посредников и наценок. Выгодно всем.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="program" id="program">
+        <div class="program__grid">
+          <div class="program__intro">
+            <p class="eyebrow eyebrow--red">Будет вкусно и весело</p>
+            <h2 class="title title--16 title--program" aria-label="Программа открытия">Програ<br class="br-desktop">мма открытия</h2>
+            <div class="program__tag-row">
+              <span class="program__tag">Вход свободный</span>
+            </div>
+          </div>
+
+          <div class="program__list">
+            <article class="event">
+              <time class="event__time">10:00</time>
+              <div class="event__info">
+                <h3 class="event__title">Большая дегустация</h3>
+                <p class="event__text">Пробуем всё, что приехало с фермы.</p>
+              </div>
+            </article>
+            <article class="event">
+              <time class="event__time">12:00</time>
+              <div class="event__info">
+                <h3 class="event__title">Мастер-класс по салатам</h3>
+                <p class="event__text">Готовим ярко, просто и очень вкусно.</p>
+              </div>
+            </article>
+            <article class="event event--last">
+              <time class="event__time">14:00</time>
+              <div class="event__info">
+                <h3 class="event__title">Розыгрыш корзины</h3>
+                <p class="event__text">Унесите домой целую корзину фруктов.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="signup" id="signup">
+        <div class="signup__card">
+          <span class="signup__ring"></span>
+          <span class="signup__square"></span>
+
+          <div class="signup__grid">
+            <div class="signup__intro">
+              <p class="signup__eyebrow">До встречи на открытии</p>
+              <h2 class="signup__title"><span>Будете</span> <span>с нами?</span></h2>
+              <p class="signup__text">Оставьте контакты — напомним об открытии за день.</p>
+            </div>
+
+            <form class="form" action="#" method="post" aria-label="Запись на открытие">
+              <label class="field">
+                <span class="field__label">Ваше имя</span>
+                <input class="field__input" type="text" name="name" placeholder="Айгуль" autocomplete="name">
+              </label>
+              <label class="field">
+                <span class="field__label">Телефон</span>
+                <input class="field__input" type="tel" name="phone" placeholder="+7 777 000 00 00" autocomplete="tel">
+              </label>
+              <div class="form__submit">
+                <button class="btn-submit" type="submit">
+                  Приду!
+                  <img src="assets/arrow-form.svg" width="20" height="20" alt="">
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo logo--footer" href="#top" aria-label="Апорт — на главную">
+            <span class="logo__mark"><img src="assets/sprout-footer.svg" width="32" height="32" alt=""></span>
+            <span class="logo__text">Апорт</span>
+          </a>
+          <p class="footer__about">Локальный рынок овощей и фруктов в Алматы.</p>
+        </div>
+
+        <div class="footer__col">
+          <p class="footer__label">Где и когда</p>
+          <p class="footer__place">Алматы, адрес уточняется</p>
+          <p class="footer__hours">Ежедневно, 9:00–20:00</p>
+        </div>
+
+        <div class="footer__col">
+          <p class="footer__label">Мы в соцсетях</p>
+          <div class="footer__social">
+            <a href="#">Instagram</a>
+            <a href="#">TikTok</a>
+            <a href="#">Telegram</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2025 Рынок «Апорт»</p>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
